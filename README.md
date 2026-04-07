@@ -19,31 +19,15 @@
 
 <br/>
 
-<!-- About + QR side by side -->
-<table>
-<tr>
-<td valign="middle" width="72%">
-
- &nbsp;**Turning trading ideas into working code**
-<br/> &nbsp;**6+ years of independent trading experience**
-<br/> &nbsp;**Building ML tools for financial markets**
-<br/> &nbsp;**JiVS Hackathon 2025 participant**
-<br/> &nbsp;**Based in Zürich, Switzerland**
-
-</td>
-<td valign="middle" align="center" width="28%">
-
-** Scan for Portfolio**
-<br/>
+<div align="center">
 
 <a href="https://stevedok22.github.io/Project-CV-Code-0.2/">
   <img src="assets/qr-portfolio.png" width="120" alt="QR — Portfolio"/>
 </a>
-<br/><sub>stevedok22.github.io</sub>
 
-</td>
-</tr>
-</table>
+<br/><sub>📱 Scan to open Portfolio &nbsp;·&nbsp; stevedok22.github.io</sub>
+
+</div>
 
 ---
 
@@ -244,11 +228,6 @@ Custom QR code generator with logo embedding
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=SteveDok22&theme=react&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" alt="GitHub Streak"/>
 
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SteveDok22&layout=compact&theme=react&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9" alt="Top Languages"/>
-
-</div>
-
----
-
 
 </div>
 
