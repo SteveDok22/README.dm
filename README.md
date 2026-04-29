@@ -239,7 +239,7 @@ Custom QR code generator with logo embedding
 
 | <img src="https://flagcdn.com/w40/ru.png" width="30"/> Russian | <img src="https://flagcdn.com/w40/gr.png" width="30"/> Greek | <img src="https://flagcdn.com/w40/gb.png" width="30"/> English | <img src="https://flagcdn.com/w40/de.png" width="30"/> German |
 |:---:|:---:|:---:|:---:|
-| **Native** | **Native** | **B2** | **A2-B1** |
+| **Native** | **Native** | **Fluent** | **A2-B1** |
 
 </div>
 
