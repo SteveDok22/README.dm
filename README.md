@@ -237,9 +237,9 @@ Custom QR code generator with logo embedding
 
 <div align="center">
 
-| <img src="https://flagcdn.com/w40/ru.png" width="30"/> Russian | <img src="https://flagcdn.com/w40/gr.png" width="30"/> Greek | <img src="https://flagcdn.com/w40/gb.png" width="30"/> English | <img src="https://flagcdn.com/w40/de.png" width="30"/> German |
+| <img src="https://flagcdn.com/w40/gb.png" width="30"/> English | <img src="https://flagcdn.com/w40/de.png" width="30"/> German | <img src="https://flagcdn.com/w40/gr.png" width="30"/> Greek | <img src="https://flagcdn.com/w40/ru.png" width="30"/> Russian |
 |:---:|:---:|:---:|:---:|
-| **Native** | **Native** | **Fluent** | **A2-B1** |
+| **Fluent** | **A2-B1** | **Native** | **Native** |
 
 </div>
 
