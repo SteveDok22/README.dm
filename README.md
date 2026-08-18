@@ -82,6 +82,47 @@
 <tr>
 <td width="50%" align="center">
 
+<a href="https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26">
+  <img src="https://raw.githubusercontent.com/SteveDok22/SteveDok22/main/assets/projects/MockupPage.gif" width="100%" alt="Sentinel · Drift Engine"/>
+</a>
+
+### [Sentinel · Drift Engine](https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26)
+Early KYC drift detection for FINMA-regulated banks — SwissHacks 2026
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white)
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26)
+
+</td>
+<td width="50%" align="center">
+
+<a href="https://jivs-hackathon-2026.vercel.app/">
+  <img src="https://raw.githubusercontent.com/SteveDok22/SteveDok22/main/assets/projects/Screen-Rec.AEGIS..gif" width="100%" alt="AEGIS — Trusted Enterprise AI"/>
+</a>
+
+### [AEGIS — Trusted Enterprise AI](https://github.com/SteveDok22/JiVS-Trusted-Enterprise-AI-26)
+Secured AI agent over enterprise data — citations, policy checks & PII masking
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00d9ff?style=for-the-badge&logoColor=black)](https://jivs-hackathon-2026.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/JiVS-Trusted-Enterprise-AI-26)
+
+</td>
+</tr>
+</table>
+
+<!-- Row 2 -->
+<table>
+<tr>
+<td width="50%" align="center">
+
 <a href="https://tradesim-pro-stiven-62203fadbb77.herokuapp.com/">
   <img src="https://raw.githubusercontent.com/SteveDok22/SteveDok22/main/assets/projects/tradesim-pro.gif" width="100%" alt="TradeSim Pro"/>
 </a>
@@ -118,7 +159,7 @@ ML-powered fraud detection with XGBoost, SHAP & Autoencoder
 </tr>
 </table>
 
-<!-- Row 2 -->
+<!-- Row 3 -->
 <table>
 <tr>
 <td width="50%" align="center">
@@ -158,7 +199,7 @@ Modern coffee shop with SVG animations & neon effects
 </tr>
 </table>
 
-<!-- Row 3 -->
+<!-- Row 4 -->
 <table>
 <tr>
 <td width="50%" align="center">
@@ -197,7 +238,7 @@ Finance survey analyzer with Google Sheets API
 </tr>
 </table>
 
-<!-- Row 4 -->
+<!-- Row 5 -->
 <table>
 <tr>
 <td width="50%" align="center">
@@ -215,47 +256,6 @@ Custom QR code generator with logo embedding
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-00d9ff?style=for-the-badge&logoColor=black)](https://stevedok22.github.io/JS.QR-Code/)
 [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/JS.QR-Code)
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26">
-  <img src="https://raw.githubusercontent.com/SteveDok22/SteveDok22/main/assets/projects/MockupPage.gif" width="100%" alt="Sentinel · Drift Engine"/>
-</a>
-
-### [Sentinel · Drift Engine](https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26)
-Early KYC drift detection for FINMA-regulated banks — SwissHacks 2026
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white)
-
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26)
-
-</td>
-</tr>
-</table>
-
-<!-- Row 5 -->
-<table>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://jivs-hackathon-2026.vercel.app/">
-  <img src="https://raw.githubusercontent.com/SteveDok22/SteveDok22/main/assets/projects/Screen-Rec.AEGIS..gif" width="100%" alt="AEGIS — Trusted Enterprise AI"/>
-</a>
-
-### [AEGIS — Trusted Enterprise AI](https://github.com/SteveDok22/JiVS-Trusted-Enterprise-AI-26)
-Secured AI agent over enterprise data — citations, policy checks & PII masking
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00d9ff?style=for-the-badge&logoColor=black)](https://jivs-hackathon-2026.vercel.app/)
-[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/JiVS-Trusted-Enterprise-AI-26)
 
 </td>
 <td width="50%" align="center">
