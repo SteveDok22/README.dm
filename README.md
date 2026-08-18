@@ -36,10 +36,10 @@
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,js,html,css,bash&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,bash&theme=dark"/>
 
 ### Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=django,flask,fastapi,react,tailwind,bootstrap,streamlit&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=django,flask,fastapi,react,next,angular,tailwind,bootstrap,streamlit&theme=dark"/>
 
 ### Data Science & ML
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,jupyter&theme=dark"/>
@@ -61,6 +61,13 @@
 <img src="https://img.shields.io/badge/Telegram_API-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google_Sheets_API-34A853?style=flat-square&logo=googlesheets&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pillow-3776AB?style=flat-square&logo=python&logoColor=white"/>
+
+### AI & LLM
+<img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black"/>
+<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white"/>
+<img src="https://img.shields.io/badge/NetworkX-1A1A1A?style=flat-square&logo=python&logoColor=white"/>
 
 </div>
 
@@ -208,6 +215,47 @@ Custom QR code generator with logo embedding
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-00d9ff?style=for-the-badge&logoColor=black)](https://stevedok22.github.io/JS.QR-Code/)
 [![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/JS.QR-Code)
+
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26">
+  <img src="https://raw.githubusercontent.com/SteveDok22/SteveDok22/main/assets/projects/MockupPage.gif" width="100%" alt="Sentinel · Drift Engine"/>
+</a>
+
+### [Sentinel · Drift Engine](https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26)
+Early KYC drift detection for FINMA-regulated banks — SwissHacks 2026
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=python&logoColor=white)
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/Swisshacks-KYC-Drift-Engine-26)
+
+</td>
+</tr>
+</table>
+
+<!-- Row 5 -->
+<table>
+<tr>
+<td width="50%" align="center">
+
+<a href="https://jivs-hackathon-2026.vercel.app/">
+  <img src="https://raw.githubusercontent.com/SteveDok22/SteveDok22/main/assets/projects/Screen-Rec.AEGIS..gif" width="100%" alt="AEGIS — Trusted Enterprise AI"/>
+</a>
+
+### [AEGIS — Trusted Enterprise AI](https://github.com/SteveDok22/JiVS-Trusted-Enterprise-AI-26)
+Secured AI agent over enterprise data — citations, policy checks & PII masking
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-00d9ff?style=for-the-badge&logoColor=black)](https://jivs-hackathon-2026.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SteveDok22/JiVS-Trusted-Enterprise-AI-26)
 
 </td>
 <td width="50%" align="center">
